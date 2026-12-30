@@ -138,7 +138,7 @@ function draw() {
   $('#again').hidden = !active?.over;
   $('#door').hidden = !active?.locked;
   if (active?.locked) $('#door-title').textContent = t('terminal.title', { name: active.name });
-  document.title = (active ? active.name + ' · ' : '') + 'Terminal';
+  document.title = (active ? active.name + ' · ' : '') + 'DaReTech Manager · Terminal';
 }
 function choose(tab) {
   active = tab || null;
